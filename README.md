@@ -8,7 +8,7 @@ Impressum in Deutsch, Englisch, Französisch und Spanisch.
 - Nutzungsbedingungen: https://zakomania.github.io/enigma2player-app/terms.html (Android) · https://zakomania.github.io/enigma2player-app/terms-ios.html (iPhone und iPad)
 - Impressum: https://zakomania.github.io/enigma2player-app/imprint.html
 - App Store: https://apps.apple.com/app/id6828738788
-- Google Play: demnächst
+- Google Play: https://play.google.com/store/apps/details?id=io.github.zakomania.enigma2player.mobile
 - Programm für Windows, Linux und macOS: https://github.com/zakomania/enigma2player
 
 Kontakt: zakomania@gmail.com
